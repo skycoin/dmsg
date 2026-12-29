@@ -21,7 +21,7 @@ services:
   dmsg-discovery:
     build:
       context: ..
-      dockerfile: docker/images/dmsg-discovery/Dockerfile
+      dockerfile: docker/dmsg-discovery.dockerfile
     container_name: "dmsg-e2e-discovery"
     hostname: dmsg-discovery
     networks:
@@ -36,7 +36,7 @@ services:
   dmsg-server:
     build:
       context: ..
-      dockerfile: docker/images/dmsg-server/Dockerfile
+      dockerfile: docker/dmsg-server.dockerfile
     container_name: "dmsg-e2e-server"
     hostname: dmsg-server
     networks:
@@ -51,7 +51,7 @@ services:
   dmsg-client:
     build:
       context: ..
-      dockerfile: docker/images/dmsg-client/Dockerfile
+      dockerfile: docker/dmsg-client.dockerfile
     container_name: "dmsg-e2e-client"
     hostname: dmsg-client
     networks:
