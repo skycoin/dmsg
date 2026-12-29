@@ -7,7 +7,7 @@
 **Created Files:**
 - `docker/docker-compose.e2e.yml` - Docker Compose configuration for e2e environment
 - `docker/e2e/dmsg-server.json` - DMSG server configuration with fixed keys
-- `docker/images/dmsg-client/Dockerfile` - Client container with dmsg utilities and test server
+- `docker/dmsg-client.dockerfile` - Client container with dmsg utilities and test server
 - `.dockerignore` - Docker build optimization
 
 **Services:**
@@ -97,9 +97,7 @@ dmsg/
 │   ├── docker-compose.e2e.yml          # E2E environment definition
 │   ├── e2e/
 │   │   └── dmsg-server.json            # Server config
-│   └── images/
-│       └── dmsg-client/
-│           └── Dockerfile              # Client container image
+│   └── dmsg-client.dockerfile          # Client container image
 ├── internal/
 │   └── e2e/
 │       ├── e2e_test.go                 # Test suite
